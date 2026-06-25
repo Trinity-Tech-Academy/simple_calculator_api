@@ -5,7 +5,7 @@ Each arithmetic operation (add, subtract, multiply, divide, power, modulo,
 square root) is an interchangeable strategy class behind a shared
 `OperationStrategy` interface.
  
-**Live interactive docs:** https://<your-app>.onrender.com/docs
+**Live interactive docs:** https://simple-calculator-api-y48j.onrender.com/docs
  
 ## Architecture
  
@@ -59,6 +59,6 @@ including a UML diagram and a SOLID-principle-by-principle breakdown.
  
 ## Related project
  
-A Streamlit UI built on this same `calculator` package is available at
-[strategy-calculator-streamlit](<link>) — the same business logic, two
+A Django UI built on this same `calculator` package is available at
+loading... — the same business logic, two
 independent clients.
